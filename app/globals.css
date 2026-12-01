@@ -92,3 +92,10 @@ footer{text-align:center;color:var(--mu);margin-top:32px;font-size:.9rem}
 }
 @media (min-width:1200px){body{font-size:17px}}
 .tip{border-left:6px solid var(--pr)}.tip p{margin:6px 0 0;color:var(--mu)}
+/* Mobile: panel samping tidak menempel (sticky) agar tidak menutupi konten */
+@media (max-width:800px){
+  .mcols aside,.qcols aside{position:static}
+  .mcols aside{display:flex;gap:8px;overflow-x:auto;padding:10px;-webkit-overflow-scrolling:touch}
+  .mcols .bab{flex:none;width:auto;white-space:nowrap;border:2px solid var(--bd);border-radius:999px;padding:8px 14px}
+  .mcols .bab.on{border-color:var(--pr)}
+}
