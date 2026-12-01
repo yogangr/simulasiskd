@@ -1,0 +1,12 @@
+import { neon } from '@neondatabase/serverless';
+import { readFileSync } from 'node:fs';
+const sql = neon(process.env.DATABASE_URL);
+const data = JSON.parse(readFileSync(new URL('../data/soal.json', import.meta.url)));
+await sql`CREATE TABLE IF NOT EXISTS soal (id serial PRIMARY KEY, kategori text NOT NULL, pertanyaan text NOT NULL, opsi jsonb NOT NULL, kunci int, skor jsonb, pembahasan text)`;
+await sql`CREATE TABLE IF NOT EXISTS hasil (id serial PRIMARY KEY, kategori text, skor int, maks int, detik int, dibuat timestamptz DEFAULT now())`;
+await sql`TRUNCATE soal RESTART IDENTITY`;
+for (const x of data) {
+  await sql`INSERT INTO soal (kategori, pertanyaan, opsi, kunci, skor, pembahasan)
+    VALUES (${x.k}, ${x.q}, ${JSON.stringify(x.o)}::jsonb, ${x.a ?? null}, ${x.s ? JSON.stringify(x.s) : null}::jsonb, ${x.e})`;
+}
+console.log(`Selesai: ${data.length} soal dimasukkan.`);
