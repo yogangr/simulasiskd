@@ -5,7 +5,7 @@ export async function GET(req) {
   const k = ['TWK', 'TIU', 'TKP'].includes(p.get('kategori')) ? p.get('kategori') : 'Semua';
   const n = Math.min(Math.max(parseInt(p.get('n')) || 10, 1), 50);
   try {
-    const rows = await sql`SELECT id, kategori, pertanyaan, opsi, kunci, skor, pembahasan FROM soal
+    const rows = await sql`SELECT id, kategori, pertanyaan, opsi FROM soal
       WHERE (${k} = 'Semua' OR kategori = ${k}) ORDER BY random() LIMIT ${n}`;
     return Response.json(rows);
   } catch (e) {

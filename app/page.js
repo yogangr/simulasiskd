@@ -1,5 +1,6 @@
 'use client';
 import { useEffect, useState } from 'react';
+import Akun from '@/components/Akun';
 
 const KAT = [
   { k: 'Semua', t: 'Campuran', d: 'TWK, TIU, dan TKP diacak', c: '#7c3aed' },
@@ -33,12 +34,13 @@ export default function Home() {
   const [riwayat, setRiwayat] = useState([]);
   const [stat, setStat] = useState({});
   const [mode, setMode] = useState('latihan');
-  const [nama, setNama] = useState('');
+  const [user, setUser] = useState(undefined);
+  const [token, setToken] = useState('');
   const [err, setErr] = useState('');
   const [loading, setLoading] = useState(false);
 
   const muatRiwayat = () => fetch('/api/hasil').then((r) => r.json()).then(setRiwayat).catch(() => {});
-  useEffect(() => { try { setNama(localStorage.getItem('nama-simulasi') || ''); } catch {} muatRiwayat(); fetch('/api/statistik').then((r) => r.json()).then(setStat).catch(() => {}); }, []);
+  useEffect(() => { fetch('/api/auth/saya').then((r) => r.json()).then((d) => setUser(d.user)).catch(() => setUser(null)); muatRiwayat(); fetch('/api/statistik').then((r) => r.json()).then(setStat).catch(() => {}); }, []);
   useEffect(() => {
     if (view !== 'quiz') return;
     const t = setInterval(() => setLeft((l) => l - 1), 1000);
@@ -50,42 +52,50 @@ export default function Home() {
     setLoading(true); setErr('');
     try {
       const r = await fetch(m === 'sim' ? '/api/simulasi' : `/api/soal?kategori=${kat}&n=${n}`);
-      const d = await r.json();
-      if (!r.ok || !Array.isArray(d) || !d.length) throw new Error(d.error || 'Belum ada soal. Jalankan npm run seed.');
-      const w = m === 'sim' ? 6000 : d.length * 60; setMode(m); setQs(d); setI(0); setAns({}); setTotal(w); setLeft(w); setView('quiz');
+      const j = await r.json(), d = m === 'sim' ? j.soal : j;
+      if (!r.ok || !Array.isArray(d) || !d.length) throw new Error(j.error || 'Belum ada soal. Jalankan npm run seed.');
+      setToken(m === 'sim' ? j.token : ''); const w = m === 'sim' ? 6000 : d.length * 60; setMode(m); setQs(d); setI(0); setAns({}); setTotal(w); setLeft(w); setView('quiz');
     } catch (e) { setErr(e.message); }
     setLoading(false);
   }
-  function mulaiSim() {
-    const n = nama.trim(); setNama(n);
-    try { localStorage.setItem('nama-simulasi', n); } catch {}
-    mulai('sim');
+  async function selesai() {
+    if (view !== 'quiz') return;
+    setView('menilai');
+    const H = { 'Content-Type': 'application/json' };
+    try {
+      if (mode === 'sim') {
+        const jawaban = Object.fromEntries(Object.entries(ans).map(([k, p]) => [qs[k].id, p]));
+        const r = await fetch('/api/simulasi/selesai', { method: 'POST', headers: H, body: JSON.stringify({ token, jawaban }) });
+        const d = await r.json();
+        if (!r.ok) throw new Error(d.error || 'Gagal menghitung hasil.');
+        setQs(qs.map((q) => ({ ...q, ...d.info[q.id] }))); setLeft(total - d.detik);
+      } else {
+        const lengkap = await Promise.all(qs.map(async (q) => ('pembahasan' in q ? q
+          : { ...q, ...(await fetch('/api/jawab', { method: 'POST', headers: H, body: JSON.stringify({ id: q.id }) }).then((r) => r.json())) })));
+        setQs(lengkap);
+        const sk = (k) => lengkap.reduce((a, q, k2) => a + (q.kategori === k ? nilai(q, ans[k2]) : 0), 0);
+        const skor = lengkap.reduce((a, q, k2) => a + nilai(q, ans[k2]), 0);
+        fetch('/api/hasil', { method: 'POST', headers: H,
+          body: JSON.stringify({ kategori: kat, twk: sk('TWK'), tiu: sk('TIU'), tkp: sk('TKP'), skor, maks: qs.length * 5, detik: total - Math.max(left, 0) }) })
+          .then(muatRiwayat).catch(() => {});
+      }
+      setView('hasil');
+    } catch (e) { setErr(e.message || 'Gagal.'); setView('menu'); }
   }
-  function selesai() {
-    const skor = qs.reduce((a, q, j) => a + nilai(q, ans[j]), 0);
-    const sk = (k) => qs.reduce((a, q, j) => a + (q.kategori === k ? nilai(q, ans[j]) : 0), 0);
-    fetch('/api/hasil', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ kategori: mode === 'sim' ? 'Simulasi' : kat, nama: mode === 'sim' ? nama : null, twk: sk('TWK'), tiu: sk('TIU'), tkp: sk('TKP'), skor, maks: qs.length * 5, detik: total - Math.max(left, 0) }) })
-      .then(muatRiwayat).catch(() => {});
-    setView('hasil');
+  async function pilih(idx, p) {
+    if (mode !== 'sim') {
+      try {
+        const d = await fetch('/api/jawab', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: qs[idx].id }) }).then((r) => r.json());
+        setQs((a) => a.map((x, k) => (k === idx ? { ...x, ...d } : x)));
+      } catch { return; }
+    }
+    setAns((a) => (a[idx] != null && mode !== 'sim' ? a : { ...a, [idx]: p }));
   }
 
-  if (view === 'nama') {
-    const valid = nama.trim().length >= 3;
+  if (view === 'menilai') {
     return (
-      <div className="shell">
-        <Top right={<button onClick={() => setView('menu')}>Batal</button>} />
-        <div className="card namacard">
-          <h1 style={{ fontSize: '1.5rem' }}>Sebelum mulai simulasi</h1>
-          <p className="sub">Tulis nama Anda. Nama dan skor simulasi akan tampil di papan peringkat.</p>
-          {err && <div className="err" role="alert">{err}</div>}
-          <label htmlFor="nama"><b>Nama</b></label>
-          <input id="nama" className="inp" value={nama} maxLength={30} autoFocus placeholder="Contoh: Budi S."
-            onChange={(e) => setNama(e.target.value)} onKeyDown={(e) => e.key === 'Enter' && valid && !loading && mulaiSim()} />
-          <p className="sub" style={{ margin: '6px 0 14px', fontSize: '.85rem' }}>Minimal 3 karakter. Boleh memakai nama panggilan atau inisial.</p>
-          <p className="sub" style={{ fontSize: '.9rem' }}>110 soal (30 TWK, 35 TIU, 45 TKP) dalam 100 menit. Pembahasan dibuka setelah selesai.</p>
-          <button className="pri" disabled={!valid || loading} onClick={mulaiSim}>{loading ? 'Memuat soal…' : 'Mulai simulasi'}</button>
-        </div>
+      <div className="shell"><Top right={null} />
+        <div className="card namacard"><h2>Menghitung hasil…</h2><p className="sub" style={{ margin: 0 }}>Mohon tunggu sebentar.</p></div>
       </div>
     );
   }
@@ -106,7 +116,7 @@ export default function Home() {
                 let cls = 'opt';
                 if (sim && j === pick) cls += ' sel'; if (reveal) { if (q.skor ? q.skor[j] === 5 : j === q.kunci) cls += ' ok'; else if (j === pick) cls += ' no'; }
                 return (
-                  <button key={j} className={cls} disabled={reveal} onClick={() => setAns({ ...ans, [i]: j })}>
+                  <button key={j} className={cls} disabled={reveal} onClick={() => pilih(i, j)}>
                     <span className="ltr">{String.fromCharCode(65 + j)}</span><span className="otx">{o}</span>
                     {reveal && q.skor && <span className="pt">+{q.skor[j]}</span>}
                   </button>
@@ -208,6 +218,7 @@ export default function Home() {
         <nav aria-label="Menu utama">
           {NAV.map((m, j) => <button key={m} className={j === 0 ? 'on' : ''} disabled={j > 3} onClick={() => j === 3 ? (window.location.href = '/peringkat') : j === 1 ? (window.location.href = '/materi') : j === 2 && document.getElementById('sim')?.scrollIntoView({ behavior: 'smooth' })} title={j > 3 ? 'Segera hadir' : ''}>{m}</button>)}
         </nav>
+        <Akun />
       </header>
       <section className="hero">
         <h1>Siap lolos SKD CPNS? Mulai latihan hari ini.</h1>
@@ -222,8 +233,8 @@ export default function Home() {
         <div id="mulai">
           {err && <div className="err" role="alert">{err}</div>}
           <div className="card simcard" id="sim">
-            <div><h2>Simulasi SKD lengkap</h2><p className="sub" style={{ margin: 0 }}>30 soal TWK, 35 TIU, 45 TKP dalam 100 menit. Pembahasan dibuka setelah selesai.</p></div>
-            <button className="pri" onClick={() => { setErr(''); setView('nama'); }} disabled={loading}>{loading ? 'Memuat…' : 'Mulai simulasi'}</button>
+            <div><h2>Simulasi SKD lengkap</h2><p className="sub" style={{ margin: 0 }}>30 soal TWK, 35 TIU, 45 TKP dalam 100 menit. Pembahasan dibuka setelah selesai. Perlu akun agar skor tercatat di peringkat.</p></div>
+            <button className="pri" onClick={() => { setErr(''); if (user) mulai('sim'); else window.location.href = '/masuk?lanjut=/'; }} disabled={loading}>{loading ? 'Memuat…' : user ? 'Mulai simulasi' : 'Masuk untuk simulasi'}</button>
           </div>
           <h2 className="sec" style={{ marginTop: 0 }}>Latihan per kategori</h2>
           <div className="grid">
