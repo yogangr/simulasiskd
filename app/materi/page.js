@@ -8,7 +8,7 @@ export default function Materi() {
   const [k, setK] = useState('TWK');
   const [id, setId] = useState(MATERI[0].id);
   const [done, setDone] = useState([]);
-  const [lihat, setLihat] = useState(false);
+  const [lihat, setLihat] = useState({});
   const [login, setLogin] = useState(false);
   useEffect(() => {
     fetch('/api/progres').then((r) => r.json()).then((d) => {
@@ -23,7 +23,7 @@ export default function Materi() {
   };
   const list = MATERI.filter((m) => m.k === k);
   const idx = MATERI.findIndex((m) => m.id === id), m = MATERI[idx], c = KAT[m.k].c, sudah = done.includes(id);
-  const pilih = (x) => { setId(x.id); setK(x.k); setLihat(false); window.scrollTo({ top: 0 }); };
+  const pilih = (x) => { setId(x.id); setK(x.k); setLihat({}); window.scrollTo({ top: 0 }); };
   const pct = Math.round((done.length / MATERI.length) * 100);
   const tipsView = (
     <div>
@@ -71,11 +71,13 @@ export default function Materi() {
             <p className="sub">{m.ring}</p>
             <ul className="poin">{m.poin.map((p, i) => <li key={i}>{p}</li>)}</ul>
           </div>
-          <div className="card">
-            <b>Contoh soal</b>
-            <p>{m.q}</p>
-            {lihat ? <div className="exp">{m.j}</div> : <button onClick={() => setLihat(true)}>Lihat pembahasan</button>}
-          </div>
+          {[{ q: m.q, j: m.j }, ...(m.lagi || [])].map((c, n) => (
+            <div className="card" key={m.id + n}>
+              <b>Contoh soal {n + 1}</b>
+              <p>{c.q}</p>
+              {lihat[n] ? <div className="exp">{c.j}</div> : <button onClick={() => setLihat({ ...lihat, [n]: true })}>Lihat pembahasan</button>}
+            </div>
+          ))}
           <div className="row" style={{ justifyContent: 'space-between' }}>
             <button disabled={idx === 0} onClick={() => pilih(MATERI[idx - 1])}>← Sebelumnya</button>
             <button className={sudah ? '' : 'pri'} onClick={() => simpan(sudah ? done.filter((x) => x !== id) : [...done, id], id, !sudah)}>{sudah ? '✓ Sudah dipelajari' : 'Tandai selesai'}</button>

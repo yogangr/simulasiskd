@@ -8,7 +8,7 @@ export async function GET() {
   try {
     await siap();
     const parts = await Promise.all(Object.entries(KUOTA).map(([k, n]) =>
-      sql`SELECT id, kategori, pertanyaan, opsi FROM soal WHERE kategori = ${k} ORDER BY random() LIMIT ${n}`));
+      sql`SELECT id, kategori, pertanyaan, opsi, gambar, tingkat FROM soal WHERE kategori = ${k} ORDER BY random() LIMIT ${n}`));
     const soal = parts.flat();
     const token = await buatToken({ tipe: 'sim', uid: u.id, ids: soal.map((s) => s.id) }, '3h');
     return Response.json({ soal, token });

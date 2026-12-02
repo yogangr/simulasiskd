@@ -19,6 +19,10 @@ const FITUR = [
 ];
 const fmt = (s) => `${String(Math.floor(Math.max(s, 0) / 60)).padStart(2, '0')}:${String(Math.max(s, 0) % 60).padStart(2, '0')}`;
 
+const TK = ['', 'Mudah', 'Sedang', 'Sulit'];
+const isSvg = (o) => typeof o === 'string' && o.startsWith('<svg');
+const Gbr = ({ s, w }) => <img alt="" width={w} src={'data:image/svg+xml;utf8,' + encodeURIComponent(s)} />;
+const Op = ({ o }) => (isSvg(o) ? <Gbr s={o} w={72} /> : o);
 const Top = ({ right }) => (
   <header className="topbar"><div className="logo"><span>C</span>Latihan CPNS</div>{right}</header>
 );
@@ -36,6 +40,7 @@ export default function Home() {
   const [mode, setMode] = useState('latihan');
   const [user, setUser] = useState(undefined);
   const [token, setToken] = useState('');
+  const [tk, setTk] = useState(0);
   const [err, setErr] = useState('');
   const [loading, setLoading] = useState(false);
 
@@ -51,9 +56,9 @@ export default function Home() {
   async function mulai(m = 'latihan') {
     setLoading(true); setErr('');
     try {
-      const r = await fetch(m === 'sim' ? '/api/simulasi' : `/api/soal?kategori=${kat}&n=${n}`);
+      const r = await fetch(m === 'sim' ? '/api/simulasi' : `/api/soal?kategori=${kat}&n=${n}&tingkat=${tk}`);
       const j = await r.json(), d = m === 'sim' ? j.soal : j;
-      if (!r.ok || !Array.isArray(d) || !d.length) throw new Error(j.error || 'Belum ada soal. Jalankan npm run seed.');
+      if (!r.ok || !Array.isArray(d) || !d.length) throw new Error(j.error || 'Belum ada soal untuk pilihan ini. Coba tingkat lain atau jalankan npm run seed.');
       setToken(m === 'sim' ? j.token : ''); const w = m === 'sim' ? 6000 : d.length * 60; setMode(m); setQs(d); setI(0); setAns({}); setTotal(w); setLeft(w); setView('quiz');
     } catch (e) { setErr(e.message); }
     setLoading(false);
@@ -110,14 +115,15 @@ export default function Home() {
         <div className="qcols">
           <div>
             <div className="card qcard" style={{ borderTopColor: c }}>
-              <div className="row"><span className="pill" style={{ background: c }}>{q.kategori}</span><span className="sub" style={{ margin: 0 }}>Soal {i + 1} dari {qs.length}</span></div>
+              <div className="row"><span className="pill" style={{ background: c }}>{q.kategori}</span>{q.tingkat && <span className="pill" style={{ background: '#64748b' }}>{TK[q.tingkat]}</span>}<span className="sub" style={{ margin: 0 }}>Soal {i + 1} dari {qs.length}</span></div>
               <h2 className="qt">{q.pertanyaan}</h2>
+              {q.gambar && <div className="gbr"><Gbr s={q.gambar} /></div>}
               {q.opsi.map((o, j) => {
                 let cls = 'opt';
                 if (sim && j === pick) cls += ' sel'; if (reveal) { if (q.skor ? q.skor[j] === 5 : j === q.kunci) cls += ' ok'; else if (j === pick) cls += ' no'; }
                 return (
                   <button key={j} className={cls} disabled={reveal} onClick={() => pilih(i, j)}>
-                    <span className="ltr">{String.fromCharCode(65 + j)}</span><span className="otx">{o}</span>
+                    <span className="ltr">{String.fromCharCode(65 + j)}</span><span className="otx">{isSvg(o) ? <Gbr s={o} w={84} /> : o}</span>
                     {reveal && q.skor && <span className="pt">+{q.skor[j]}</span>}
                   </button>
                 );
@@ -200,8 +206,9 @@ export default function Home() {
             <div className="card qcard" key={j} style={{ borderTopColor: warna(q.kategori) }}>
               <span className="pill" style={{ background: warna(q.kategori) }}>{q.kategori}</span>
               <h2 className="qt" style={{ fontSize: '1.05rem' }}>{q.pertanyaan}</h2>
-              <p style={{ margin: '4px 0' }}><b>Jawaban Anda:</b> {ans[j] == null ? 'Tidak dijawab' : q.opsi[ans[j]]}</p>
-              <p style={{ margin: '4px 0', color: 'var(--ok)' }}><b>Jawaban terbaik:</b> {q.opsi[best]}</p>
+              {q.gambar && <div className="gbr"><Gbr s={q.gambar} /></div>}
+              <p style={{ margin: '4px 0' }}><b>Jawaban Anda:</b> {ans[j] == null ? 'Tidak dijawab' : <Op o={q.opsi[ans[j]]} />}</p>
+              <p style={{ margin: '4px 0', color: 'var(--ok)' }}><b>Jawaban terbaik:</b> <Op o={q.opsi[best]} /></p>
               <div className="exp">{q.pembahasan}</div>
             </div>
           );
@@ -248,6 +255,10 @@ export default function Home() {
             <b>Jumlah soal</b>
             <div className="row">
               {[10, 20, 30].map((v) => <button key={v} className={`chip ${n === v ? 'on' : ''}`} onClick={() => setN(v)}>{v} soal · {v} menit</button>)}
+            </div>
+            <b>Tingkat kesulitan</b>
+            <div className="row">
+              {[[0, 'Semua'], [1, 'Mudah'], [2, 'Sedang'], [3, 'Sulit']].map(([v, l]) => <button key={v} className={`chip ${tk === v ? 'on' : ''}`} onClick={() => setTk(v)}>{l}</button>)}
             </div>
             <button className="pri" onClick={() => mulai()} disabled={loading}>{loading ? 'Memuat soal…' : 'Mulai latihan'}</button>
           </div>

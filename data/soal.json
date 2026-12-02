@@ -2129,5 +2129,423 @@
 3
 ],
 "e": "Pilihan bernilai 5 menunjukkan sikap proaktif, bertanggung jawab, sesuai aturan, dan mengutamakan pelayanan serta kerja sama."
+},
+{
+"k": "TWK",
+"q": "Lambang negara Indonesia adalah...",
+"o": [
+"Garuda Pancasila",
+"Burung Merak",
+"Elang Jawa",
+"Cendrawasih"
+],
+"a": 0,
+"e": "Lambang negara adalah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika.",
+"t": 1
+},
+{
+"k": "TWK",
+"q": "Hari Kemerdekaan Republik Indonesia diperingati setiap tanggal...",
+"o": [
+"17 Agustus",
+"1 Juni",
+"28 Oktober",
+"10 November"
+],
+"a": 0,
+"e": "Proklamasi dibacakan pada 17 Agustus 1945.",
+"t": 1
+},
+{
+"k": "TWK",
+"q": "Hak atas pengakuan, jaminan, dan kepastian hukum yang adil diatur dalam...",
+"o": [
+"Pasal 28A",
+"Pasal 28D ayat (1)",
+"Pasal 28E",
+"Pasal 28F"
+],
+"a": 1,
+"e": "Pasal 28D ayat (1) UUD 1945.",
+"t": 2
+},
+{
+"k": "TWK",
+"q": "Pelaksanaan kedaulatan rakyat melalui pemilu paling mencerminkan sila ke...",
+"o": [
+"1",
+"2",
+"3",
+"4"
+],
+"a": 3,
+"e": "Sila ke-4 menekankan kerakyatan dan permusyawaratan/perwakilan.",
+"t": 2
+},
+{
+"k": "TWK",
+"q": "Lembaga yang BUKAN pelaku kekuasaan kehakiman menurut Pasal 24 UUD 1945 adalah...",
+"o": [
+"Mahkamah Agung",
+"Mahkamah Konstitusi",
+"Komisi Yudisial",
+"Pengadilan Negeri"
+],
+"a": 2,
+"e": "Kekuasaan kehakiman dijalankan MA, badan peradilan di bawahnya, dan MK. KY bersifat penunjang.",
+"t": 3
+},
+{
+"k": "TWK",
+"q": "Pembatasan masa jabatan Presiden dan Wakil Presiden dihasilkan pada amandemen UUD 1945 ke...",
+"o": [
+"Pertama",
+"Kedua",
+"Ketiga",
+"Keempat"
+],
+"a": 0,
+"e": "Amandemen pertama (1999) mengubah Pasal 7.",
+"t": 3
+},
+{
+"k": "TIU",
+"q": "15% dari 240 adalah...",
+"o": [
+"30",
+"36",
+"40",
+"42"
+],
+"a": 1,
+"e": "240 × 0,15 = 36.",
+"t": 1
+},
+{
+"k": "TIU",
+"q": "Rata-rata empat bilangan adalah 12. Tiga bilangan di antaranya 8, 10, dan 14. Bilangan keempat adalah...",
+"o": [
+"14",
+"16",
+"18",
+"20"
+],
+"a": 1,
+"e": "Jumlah 48, sedangkan 8 + 10 + 14 = 32, sehingga sisanya 16.",
+"t": 2
+},
+{
+"k": "TIU",
+"q": "Jika 2(x + 3) = 3x − 4, nilai x adalah...",
+"o": [
+"8",
+"10",
+"12",
+"14"
+],
+"a": 1,
+"e": "2x + 6 = 3x − 4, sehingga x = 10.",
+"t": 2
+},
+{
+"k": "TIU",
+"q": "Kereta A berangkat pukul 08.00 dengan 60 km/jam. Kereta B berangkat dari tempat yang sama pukul 10.00 dengan 90 km/jam searah. B menyusul A pada pukul...",
+"o": [
+"12.00",
+"13.00",
+"14.00",
+"15.00"
+],
+"a": 2,
+"e": "Pukul 10.00 A sudah 120 km di depan; selisih kecepatan 30 km/jam, sehingga 4 jam kemudian, yaitu 14.00.",
+"t": 3
+},
+{
+"k": "TIU",
+"q": "A menyelesaikan pekerjaan dalam 10 hari, B dalam 15 hari. Setelah bekerja bersama 3 hari, A berhenti. B menyelesaikan sisanya dalam...",
+"o": [
+"6 hari",
+"7 hari",
+"7,5 hari",
+"8 hari"
+],
+"a": 2,
+"e": "Bersama 3 hari = 3 × 1/6 = 1/2 pekerjaan. Sisa 1/2 oleh B = 7,5 hari.",
+"t": 3
+},
+{
+"k": "TIU",
+"q": "2, 4, 12, 48, 240, ...",
+"o": [
+"960",
+"1.200",
+"1.440",
+"1.920"
+],
+"a": 2,
+"e": "Dikalikan 2, 3, 4, 5, lalu 6: 240 × 6 = 1.440.",
+"t": 3
+},
+{
+"k": "TKP",
+"q": "Anda mendapat tugas rutin yang membosankan. Anda...",
+"o": [
+"Mengerjakannya tertib sambil mencari cara agar lebih efisien",
+"Mengerjakannya seadanya",
+"Menundanya sampai mendesak",
+"Terus meminta tugas lain"
+],
+"s": [
+5,
+2,
+1,
+3
+],
+"e": "Pilihan bernilai 5 menunjukkan sikap proaktif, bertanggung jawab, sesuai aturan, dan mengutamakan pelayanan serta kerja sama.",
+"t": 1
+},
+{
+"k": "TKP",
+"q": "Anda salah mengirim email ke penerima yang keliru. Anda...",
+"o": [
+"Segera meminta penerima menghapusnya dan memberi tahu atasan",
+"Membiarkannya",
+"Mengirim ulang tanpa penjelasan",
+"Menyalahkan sistem"
+],
+"s": [
+5,
+1,
+3,
+2
+],
+"e": "Pilihan bernilai 5 menunjukkan sikap proaktif, bertanggung jawab, sesuai aturan, dan mengutamakan pelayanan serta kerja sama.",
+"t": 1
+},
+{
+"k": "TKP",
+"q": "Warga bertanya tentang prosedur yang baru berubah dan Anda belum paham. Anda...",
+"o": [
+"Mengecek aturan terbaru atau bertanya ke senior lalu menjelaskan",
+"Menjawab menurut aturan lama",
+"Mengatakan belum paham dan menyuruhnya pulang",
+"Meminta menunggu tanpa kepastian"
+],
+"s": [
+5,
+2,
+1,
+3
+],
+"e": "Pilihan bernilai 5 menunjukkan sikap proaktif, bertanggung jawab, sesuai aturan, dan mengutamakan pelayanan serta kerja sama.",
+"t": 2
+},
+{
+"k": "TKP",
+"q": "Salah satu anggota tim jarang berkontribusi. Anda...",
+"o": [
+"Berbicara dengannya mencari kendala lalu membagi ulang tugas",
+"Mengerjakan bagiannya diam-diam",
+"Melapor ke atasan tanpa berbicara dulu",
+"Membiarkannya"
+],
+"s": [
+5,
+3,
+2,
+1
+],
+"e": "Pilihan bernilai 5 menunjukkan sikap proaktif, bertanggung jawab, sesuai aturan, dan mengutamakan pelayanan serta kerja sama.",
+"t": 2
+},
+{
+"k": "TKP",
+"q": "Atasan meminta Anda mengubah angka laporan agar capaian terlihat lebih baik. Anda...",
+"o": [
+"Menolak dengan sopan, menyajikan data apa adanya, dan menjelaskan kendalanya",
+"Mengubah sedikit saja",
+"Mengubah tetapi menyimpan data asli",
+"Menunda laporan tanpa penjelasan"
+],
+"s": [
+5,
+1,
+2,
+3
+],
+"e": "Pilihan bernilai 5 menunjukkan sikap proaktif, bertanggung jawab, sesuai aturan, dan mengutamakan pelayanan serta kerja sama.",
+"t": 3
+},
+{
+"k": "TKP",
+"q": "Dua rekan Anda berselisih sehingga pekerjaan tim terhambat. Anda...",
+"o": [
+"Mempertemukan keduanya, mendengar masing-masing, dan mencari solusi bersama",
+"Memihak yang menurut Anda benar",
+"Melapor ke atasan agar diselesaikan",
+"Menunggu mereka berdamai"
+],
+"s": [
+5,
+2,
+4,
+1
+],
+"e": "Pilihan bernilai 5 menunjukkan sikap proaktif, bertanggung jawab, sesuai aturan, dan mengutamakan pelayanan serta kerja sama.",
+"t": 3
+},
+{
+"k": "TIU",
+"q": "Tentukan gambar yang tepat untuk menggantikan tanda tanya (?) pada pola berikut.",
+"g": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"612\" height=\"108\" viewBox=\"0 0 340 60\"><g transform=\"translate(0 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(70 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(45) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(140 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(90) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(210 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(135) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(280 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff6d6\" stroke=\"#f5d76e\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"30\" y=\"40\" font-family=\"sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#8a6d00\">?</text></g></svg>",
+"o": [
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(270) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(225) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(180) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(90) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>"
+],
+"a": 2,
+"e": "Panah berputar 45° searah jarum jam pada setiap langkah, sehingga berikutnya 180°.",
+"t": 1
+},
+{
+"k": "TIU",
+"q": "Tentukan gambar yang tepat untuk menggantikan tanda tanya (?) pada pola berikut.",
+"g": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"612\" height=\"108\" viewBox=\"0 0 340 60\"><g transform=\"translate(0 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><circle cx=\"14\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/></g><g transform=\"translate(70 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><circle cx=\"14\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"28\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"42\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/></g><g transform=\"translate(140 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><circle cx=\"14\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"28\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"42\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"14\" cy=\"24\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"28\" cy=\"24\" r=\"5\" fill=\"#1d6cf2\"/></g><g transform=\"translate(210 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><circle cx=\"14\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"28\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"42\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"14\" cy=\"24\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"28\" cy=\"24\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"42\" cy=\"24\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"14\" cy=\"37\" r=\"5\" fill=\"#1d6cf2\"/></g><g transform=\"translate(280 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff6d6\" stroke=\"#f5d76e\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"30\" y=\"40\" font-family=\"sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#8a6d00\">?</text></g></svg>",
+"o": [
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><circle cx=\"14\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"28\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"42\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"14\" cy=\"24\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"28\" cy=\"24\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"42\" cy=\"24\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"14\" cy=\"37\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"28\" cy=\"37\" r=\"5\" fill=\"#1d6cf2\"/></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><circle cx=\"14\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"28\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"42\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"14\" cy=\"24\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"28\" cy=\"24\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"42\" cy=\"24\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"14\" cy=\"37\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"28\" cy=\"37\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"42\" cy=\"37\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"14\" cy=\"50\" r=\"5\" fill=\"#1d6cf2\"/></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><circle cx=\"14\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"28\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"42\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"14\" cy=\"24\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"28\" cy=\"24\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"42\" cy=\"24\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"14\" cy=\"37\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"28\" cy=\"37\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"42\" cy=\"37\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"14\" cy=\"50\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"28\" cy=\"50\" r=\"5\" fill=\"#1d6cf2\"/></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><circle cx=\"14\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"28\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"42\" cy=\"11\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"14\" cy=\"24\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"28\" cy=\"24\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"42\" cy=\"24\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"14\" cy=\"37\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"28\" cy=\"37\" r=\"5\" fill=\"#1d6cf2\"/><circle cx=\"42\" cy=\"37\" r=\"5\" fill=\"#1d6cf2\"/></svg>"
+],
+"a": 3,
+"e": "Jumlah titik bertambah 2 pada setiap langkah: 1, 3, 5, 7, lalu 9.",
+"t": 1
+},
+{
+"k": "TIU",
+"q": "Tentukan gambar yang tepat untuk menggantikan tanda tanya (?) pada pola berikut.",
+"g": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"612\" height=\"108\" viewBox=\"0 0 340 60\"><g transform=\"translate(0 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30.0,10.0 47.3,40.0 12.7,40.0\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(70 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30.0,10.0 50.0,30.0 30.0,50.0 10.0,30.0\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(140 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30.0,10.0 49.0,23.8 41.8,46.2 18.2,46.2 11.0,23.8\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(210 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30.0,10.0 47.3,20.0 47.3,40.0 30.0,50.0 12.7,40.0 12.7,20.0\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(280 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff6d6\" stroke=\"#f5d76e\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"30\" y=\"40\" font-family=\"sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#8a6d00\">?</text></g></svg>",
+"o": [
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30.0,10.0 47.3,40.0 12.7,40.0\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30.0,10.0 45.6,17.5 49.5,34.5 38.7,48.0 21.3,48.0 10.5,34.5 14.4,17.5\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30.0,10.0 49.0,23.8 41.8,46.2 18.2,46.2 11.0,23.8\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30.0,10.0 50.0,30.0 30.0,50.0 10.0,30.0\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>"
+],
+"a": 1,
+"e": "Jumlah sisi bertambah 1 pada setiap langkah: segitiga, segiempat, segilima, segienam, lalu segitujuh.",
+"t": 1
+},
+{
+"k": "TIU",
+"q": "Tentukan gambar yang tepat untuk menggantikan tanda tanya (?) pada pola berikut.",
+"g": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"612\" height=\"108\" viewBox=\"0 0 340 60\"><g transform=\"translate(0 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(0.4 0.4) translate(-30 -30)\"><circle cx=\"30\" cy=\"30\" r=\"18\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(70 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(0.7 0.7) translate(-30 -30)\"><circle cx=\"30\" cy=\"30\" r=\"18\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(140 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><circle cx=\"30\" cy=\"30\" r=\"18\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(210 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.3 1.3) translate(-30 -30)\"><circle cx=\"30\" cy=\"30\" r=\"18\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(280 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff6d6\" stroke=\"#f5d76e\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"30\" y=\"40\" font-family=\"sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#8a6d00\">?</text></g></svg>",
+"o": [
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(0.7 0.7) translate(-30 -30)\"><circle cx=\"30\" cy=\"30\" r=\"18\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><circle cx=\"30\" cy=\"30\" r=\"18\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.6 1.6) translate(-30 -30)\"><circle cx=\"30\" cy=\"30\" r=\"18\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.3 1.3) translate(-30 -30)\"><circle cx=\"30\" cy=\"30\" r=\"18\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>"
+],
+"a": 2,
+"e": "Lingkaran membesar secara bertahap dan terus bertambah besar.",
+"t": 1
+},
+{
+"k": "TIU",
+"q": "Tentukan gambar yang tepat untuk menggantikan tanda tanya (?) pada pola berikut.",
+"g": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"612\" height=\"108\" viewBox=\"0 0 340 60\"><g transform=\"translate(0 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,9 52,50 8,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(70 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"13,13 47,13 47,47 13,47\" fill=\"none\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(140 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><circle cx=\"30\" cy=\"30\" r=\"18\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(210 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,9 52,50 8,50\" fill=\"none\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(280 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff6d6\" stroke=\"#f5d76e\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"30\" y=\"40\" font-family=\"sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#8a6d00\">?</text></g></svg>",
+"o": [
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><circle cx=\"30\" cy=\"30\" r=\"18\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"13,13 47,13 47,47 13,47\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"13,13 47,13 47,47 13,47\" fill=\"none\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,9 52,50 8,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>"
+],
+"a": 1,
+"e": "Bentuk berulang tiap tiga langkah (segitiga, persegi, lingkaran) dan isinya bergantian terisi lalu kosong. Langkah kelima: persegi terisi.",
+"t": 2
+},
+{
+"k": "TIU",
+"q": "Tentukan gambar yang tepat untuk menggantikan tanda tanya (?) pada pola berikut.",
+"g": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"612\" height=\"108\" viewBox=\"0 0 340 60\"><g transform=\"translate(0 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(70 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(45) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"none\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(140 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(90) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(210 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(135) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"none\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(280 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff6d6\" stroke=\"#f5d76e\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"30\" y=\"40\" font-family=\"sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#8a6d00\">?</text></g></svg>",
+"o": [
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(225) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(135) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(180) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(180) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"none\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>"
+],
+"a": 2,
+"e": "Panah berputar 45° dan isinya bergantian terisi lalu kosong. Langkah kelima: 180°, terisi.",
+"t": 2
+},
+{
+"k": "TIU",
+"q": "Tentukan gambar yang tepat untuk menggantikan tanda tanya (?) pada pola berikut.",
+"g": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"486\" height=\"108\" viewBox=\"0 0 270 60\"><g transform=\"translate(0 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"14,8 28,8 28,36 46,36 46,50 14,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(70 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(90) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"14,8 28,8 28,36 46,36 46,50 14,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(140 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(180) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"14,8 28,8 28,36 46,36 46,50 14,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(210 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff6d6\" stroke=\"#f5d76e\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"30\" y=\"40\" font-family=\"sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#8a6d00\">?</text></g></svg>",
+"o": [
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(270) scale(-1.0 1.0) translate(-30 -30)\"><polygon points=\"14,8 28,8 28,36 46,36 46,50 14,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(180) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"14,8 28,8 28,36 46,36 46,50 14,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"14,8 28,8 28,36 46,36 46,50 14,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(270) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"14,8 28,8 28,36 46,36 46,50 14,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>"
+],
+"a": 3,
+"e": "Huruf L berputar 90° searah jarum jam pada setiap langkah, sehingga berikutnya 270° tanpa dicerminkan.",
+"t": 2
+},
+{
+"k": "TIU",
+"q": "Tentukan bayangan cermin dari gambar di samping terhadap garis putus-putus (cermin tegak).",
+"g": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"216\" height=\"108\" viewBox=\"0 0 120 60\"><g><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"14,8 28,8 28,36 46,36 46,50 14,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><line x1=\"86\" y1=\"0\" x2=\"86\" y2=\"60\" stroke=\"#8a6d00\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/></svg>",
+"o": [
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"14,8 28,8 28,36 46,36 46,50 14,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(-1.0 1.0) translate(-30 -30)\"><polygon points=\"14,8 28,8 28,36 46,36 46,50 14,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(90) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"14,8 28,8 28,36 46,36 46,50 14,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(180) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"14,8 28,8 28,36 46,36 46,50 14,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>"
+],
+"a": 1,
+"e": "Pencerminan tegak membalik gambar kiri ke kanan tanpa memutarnya.",
+"t": 2
+},
+{
+"k": "TIU",
+"q": "Manakah hasil pemutaran gambar di samping sebesar 90° searah jarum jam?",
+"g": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"108\" height=\"108\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"14,8 28,8 28,36 46,36 46,50 14,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"o": [
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(270) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"14,8 28,8 28,36 46,36 46,50 14,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(180) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"14,8 28,8 28,36 46,36 46,50 14,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(90) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"14,8 28,8 28,36 46,36 46,50 14,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(-1.0 1.0) translate(-30 -30)\"><polygon points=\"14,8 28,8 28,36 46,36 46,50 14,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>"
+],
+"a": 2,
+"e": "Rotasi 90° searah jarum jam memutar gambar seperempat putaran ke kanan.",
+"t": 2
+},
+{
+"k": "TIU",
+"q": "Tentukan gambar yang tepat untuk menggantikan tanda tanya (?) pada pola berikut.",
+"g": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"360\" viewBox=\"0 0 200 200\"><g transform=\"translate(0 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,9 52,50 8,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(70 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"13,13 47,13 47,47 13,47\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(140 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><circle cx=\"30\" cy=\"30\" r=\"18\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(0 70)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"13,13 47,13 47,47 13,47\" fill=\"none\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(70 70)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><circle cx=\"30\" cy=\"30\" r=\"18\" fill=\"none\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(140 70)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,9 52,50 8,50\" fill=\"none\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(0 140)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><circle cx=\"30\" cy=\"30\" r=\"18\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(70 140)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,9 52,50 8,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(140 140)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff6d6\" stroke=\"#f5d76e\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"30\" y=\"40\" font-family=\"sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#8a6d00\">?</text></g></svg>",
+"o": [
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"13,13 47,13 47,47 13,47\" fill=\"none\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><circle cx=\"30\" cy=\"30\" r=\"18\" fill=\"none\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,9 52,50 8,50\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"13,13 47,13 47,47 13,47\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>"
+],
+"a": 3,
+"e": "Setiap baris memuat tiga bentuk berbeda dengan isi yang sama dalam satu baris. Baris ketiga terisi, dan bentuk yang belum muncul adalah persegi.",
+"t": 3
+},
+{
+"k": "TIU",
+"q": "Tentukan gambar yang tepat untuk menggantikan tanda tanya (?) pada pola berikut.",
+"g": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"612\" height=\"108\" viewBox=\"0 0 340 60\"><g transform=\"translate(0 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(1.2 1.2) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(70 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(90) scale(1.0 1.0) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(140 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(180) scale(0.8 0.8) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(210 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(270) scale(0.6 0.6) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(280 0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff6d6\" stroke=\"#f5d76e\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"30\" y=\"40\" font-family=\"sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#8a6d00\">?</text></g></svg>",
+"o": [
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(270) scale(0.4 0.4) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(0.4 0.4) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(0) scale(0.6 0.6) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>",
+"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" rx=\"6\" fill=\"#fff\" stroke=\"#c9d9ee\" stroke-width=\"2\"/><g transform=\"translate(30 30) rotate(90) scale(0.4 0.4) translate(-30 -30)\"><polygon points=\"30,8 44,30 35,30 35,52 25,52 25,30 16,30\" fill=\"#1d6cf2\" stroke=\"#1d6cf2\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></svg>"
+],
+"a": 1,
+"e": "Panah berputar 90° dan mengecil 0,2 pada setiap langkah. Langkah kelima: 360° (kembali ke atas) dengan ukuran paling kecil.",
+"t": 3
 }
 ]
