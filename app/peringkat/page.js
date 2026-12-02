@@ -15,7 +15,7 @@ export default function Peringkat() {
     <div className="shell">
       <header className="topbar">
         <Link href="/" className="logo"><span>C</span>Latihan CPNS</Link>
-        <nav><Link href="/"><button>Latihan</button></Link><Link href="/materi"><button>Materi</button></Link><button className="on">Peringkat</button></nav><Akun />
+        <nav><Link href="/"><button>Latihan</button></Link><Link href="/materi"><button>Materi</button></Link><button className="on">Peringkat</button><Link href="/peluang"><button>Peluang Formasi</button></Link></nav><Akun />
       </header>
       <section className="hero">
         <h1>Peringkat simulasi SKD</h1>

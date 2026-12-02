@@ -11,7 +11,7 @@ const KAT = [
 const warna = (k) => KAT.find((x) => x.k === k)?.c;
 const nilai = (q, p) => (p == null ? 0 : q.skor ? q.skor[p] : p === q.kunci ? 5 : 0);
 const AMBANG = { TWK: 65, TIU: 80, TKP: 166 };
-const NAV = ['Latihan', 'Materi', 'Simulasi SKD', 'Peringkat', 'Statistik'];
+const NAV = ['Latihan', 'Materi', 'Simulasi SKD', 'Peringkat', 'Peluang Formasi', 'Statistik'];
 const FITUR = [
   ['📈', 'Statistik belajar', 'Grafik perkembangan skor per kategori dari waktu ke waktu.'],
   ['🔖', 'Soal tersimpan', 'Tandai soal sulit dan ulangi kapan saja.'],
@@ -223,7 +223,7 @@ export default function Home() {
       <header className="topbar">
         <div className="logo"><span>C</span>Latihan CPNS</div>
         <nav aria-label="Menu utama">
-          {NAV.map((m, j) => <button key={m} className={j === 0 ? 'on' : ''} disabled={j > 3} onClick={() => j === 3 ? (window.location.href = '/peringkat') : j === 1 ? (window.location.href = '/materi') : j === 2 && document.getElementById('sim')?.scrollIntoView({ behavior: 'smooth' })} title={j > 3 ? 'Segera hadir' : ''}>{m}</button>)}
+          {NAV.map((m, j) => <button key={m} className={j === 0 ? 'on' : ''} disabled={j > 4} onClick={() => j === 4 ? (window.location.href = '/peluang') : j === 3 ? (window.location.href = '/peringkat') : j === 1 ? (window.location.href = '/materi') : j === 2 && document.getElementById('sim')?.scrollIntoView({ behavior: 'smooth' })} title={j > 4 ? 'Segera hadir' : ''}>{m}</button>)}
         </nav>
         <Akun />
       </header>
@@ -264,6 +264,7 @@ export default function Home() {
           </div>
         </div>
         <aside>
+          <a className="card matcard" href="/peluang"><b>🎯 Cek peluang formasi</b><span>Bandingkan skor Anda dengan skor lolos per instansi</span></a>
           <a className="card matcard" href="/peringkat"><b>🏆 Peringkat simulasi</b><span>Lihat skor tertinggi peserta simulasi SKD</span></a>
           <a className="card matcard" href="/materi"><b>📚 Materi belajar</b><span>28 bab materi plus tips dan trik menjawab</span></a>
           <div className="card pg"><h2>Nilai ambang SKD</h2>

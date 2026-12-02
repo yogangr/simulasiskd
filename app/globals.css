@@ -102,3 +102,10 @@ footer{text-align:center;color:var(--mu);margin-top:32px;font-size:.9rem}
 .akun{display:flex;gap:10px;align-items:center;font-size:.95rem}.akun a{text-decoration:none}
 .gbr{margin:6px 0 14px}.gbr img{max-width:100%;height:auto;display:block}
 .otx img{display:block;height:auto;max-width:100%}
+.catatan{background:#fff6d6;border-color:#f5d76e}.catatan ul{margin:8px 0 0;padding-left:20px}.catatan li{margin:6px 0}
+.skala{position:relative;height:12px;background:#e8f0fd;border-radius:6px}
+.skala i{position:absolute;top:0;height:12px;display:block}
+.skala .rng{background:#a9c6f7;border-radius:6px}
+.skala .med{width:3px;margin-left:-1px;background:#14233a;top:-3px;height:18px;border-radius:2px}
+.skala .me{width:16px;height:16px;top:-2px;margin-left:-8px;background:#ffd43b;border:3px solid #14233a;border-radius:50%}
+.s-ok{background:var(--ok)}.s-mid{background:#d97706}.s-no{background:var(--no)}
